@@ -1,0 +1,25 @@
+/* Write your CSS here */
+.app-container {
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+  min-height: 100vh;
+}
+
+.error-message {
+  color: #00e7ff;
+  margin: 4px;
+  font-size: 24px;
+  font-family: 'Roboto';
+  font-weight: bold;
+  text-align: center;
+}
+
+@media (min-width: 576px) {
+  .error-message {
+    font-size: 48px;
+    font-family: 'Roboto';
+  }
+}
